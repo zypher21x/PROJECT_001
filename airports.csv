@@ -1,0 +1,110 @@
+ident,name,municipality,iso_country,latitude_deg,longitude_deg
+CYUL,Montreal / Pierre Elliott Trudeau International Airport,Montréal,CA,45.4706001282,-73.7407989502
+CYVR,Vancouver International Airport,Vancouver,CA,49.193901062,-123.183998108
+CYYC,Calgary International Airport,Calgary,CA,51.113899231,-114.019996643
+CYYZ,Lester B. Pearson International Airport,Toronto,CA,43.6772003174,-79.63059997559999
+DNMM,Murtala Muhammed International Airport,Lagos,NG,6.5773701667785645,3.321160078048706
+EBBR,Brussels Airport,Brussels,BE,50.901401519800004,4.48443984985
+EDDB,Berlin Brandenburg Airport,Berlin,DE,52.351389,13.493889
+EDDF,Frankfurt am Main Airport,Frankfurt am Main,DE,50.033333,8.570556
+EDDM,Munich Airport,Munich,DE,48.353802,11.7861
+EGKK,London Gatwick Airport,London,GB,51.148102,-0.190278
+EGLL,London Heathrow Airport,London,GB,51.4706,-0.461941
+EGPH,Edinburgh Airport,Edinburgh,GB,55.95000076293945,-3.372499942779541
+EHAM,Amsterdam Airport Schiphol,Amsterdam,NL,52.308601,4.76389
+EIDW,Dublin Airport,Dublin,IE,53.421299,-6.27007
+EKCH,Copenhagen Kastrup Airport,Copenhagen,DK,55.617900848389,12.656000137329
+ENGM,Oslo Gardermoen Airport,Oslo,NO,60.193901062012,11.100399971008
+EPWA,Warsaw Chopin Airport,Warsaw,PL,52.1656990051,20.967100143399996
+ESSA,Stockholm-Arlanda Airport,Stockholm,SE,59.651901245117,17.918600082397
+FACT,Cape Town International Airport,Cape Town,ZA,-33.9648017883,18.6016998291
+FAOR,OR Tambo International Airport,Johannesburg,ZA,-26.1392,28.246
+FIMP,Sir Seewoosagur Ramgoolam International Airport,Port Louis,MU,-20.430201,57.683601
+GCTS,Tenerife South Airport,Tenerife Island,ES,28.044500351,-16.5725002289
+GMMN,Mohammed V International Airport,Casablanca,MA,33.36750030517578,-7.589970111846924
+HAAB,Addis Ababa Bole International Airport,Addis Ababa,ET,8.97789001465,38.799301147499996
+HECA,Cairo International Airport,Cairo,EG,30.12190055847168,31.40559959411621
+HKJK,Jomo Kenyatta International Airport,Nairobi,KE,-1.31923997402,36.9277992249
+KATL,Hartsfield Jackson Atlanta International Airport,Atlanta,US,33.6367,-84.428101
+KBOS,General Edward Lawrence Logan International Airport,Boston,US,42.36429977,-71.00520325
+KBWI,Baltimore/Washington International Thurgood Marshall Airport,Baltimore,US,39.1754,-76.668297
+KCLT,Charlotte Douglas International Airport,Charlotte,US,35.2140007019043,-80.94309997558594
+KDEN,Denver International Airport,Denver,US,39.861698150635,-104.672996521
+KDFW,Dallas Fort Worth International Airport,Dallas-Fort Worth,US,32.896801,-97.038002
+KDTW,Detroit Metropolitan Wayne County Airport,Detroit,US,42.212398529052734,-83.35340118408203
+KEWR,Newark Liberty International Airport,Newark,US,40.692501068115234,-74.168701171875
+KIAD,Washington Dulles International Airport,"Washington, DC",US,38.9445,-77.455803
+KIAH,George Bush Intercontinental Houston Airport,Houston,US,29.984399795532227,-95.34140014648438
+KJFK,John F Kennedy International Airport,New York,US,40.639801,-73.7789
+KLAS,McCarran International Airport,Las Vegas,US,36.08010101,-115.1520004
+KLAX,Los Angeles International Airport,Los Angeles,US,33.942501,-118.407997
+KMCO,Orlando International Airport,Orlando,US,28.429399490356445,-81.30899810791016
+KMIA,Miami International Airport,Miami,US,25.79319953918457,-80.29060363769531
+KMSP,Minneapolis-St Paul International/Wold-Chamberlain Airport,Minneapolis,US,44.882,-93.221802
+KORD,Chicago O'Hare International Airport,Chicago,US,41.9786,-87.9048
+KPHX,Phoenix Sky Harbor International Airport,Phoenix,US,33.43429946899414,-112.01200103759766
+KSEA,Seattle Tacoma International Airport,Seattle,US,47.449001,-122.308998
+KSFO,San Francisco International Airport,San Francisco,US,37.61899948120117,-122.375
+LEBL,Barcelona International Airport,Barcelona,ES,41.2971,2.07846
+LEMD,Adolfo Suárez Madrid–Barajas Airport,Madrid,ES,40.471926,-3.56264
+LFPG,Charles de Gaulle International Airport,Paris,FR,49.012798,2.55
+LFPO,Paris-Orly Airport,Paris,FR,48.7233333,2.3794444
+LHBP,Budapest Liszt Ferenc International Airport,Budapest,HU,47.42976,19.261093
+LIMC,Malpensa International Airport,Milan,IT,45.6306,8.72811
+LIRF,Leonardo da Vinci–Fiumicino Airport,Rome,IT,41.8002778,12.2388889
+LKPR,Václav Havel Airport Prague,Prague,CZ,50.1008,14.26
+LLBG,Ben Gurion International Airport,Tel Aviv,IL,32.01139831542969,34.88669967651367
+LPPR,Francisco de Sá Carneiro Airport,Porto,PT,41.2481002808,-8.68138980865
+LPPT,Humberto Delgado Airport (Lisbon Portela Airport),Lisbon,PT,38.7813,-9.13592
+LSGG,Geneva Cointrin International Airport,Geneva,CH,46.23809814453125,6.108950138092041
+LSZH,Zürich Airport,Zurich,CH,47.464699,8.54917
+LTAC,Esenboğa International Airport,Ankara,TR,40.128101348899996,32.995098114
+LTFM,Istanbul Airport,"Arnavutköy, Istanbul",TR,41.261297,28.741951
+MMMX,Licenciado Benito Juarez International Airport,Mexico City,MX,19.4363,-99.072098
+MMUN,Cancún International Airport,Cancún,MX,21.036500930800003,-86.8770980835
+NZAA,Auckland International Airport,Auckland,NZ,-37.008098602299995,174.792007446
+OEJN,King Abdulaziz International Airport,Jeddah,SA,21.6796,39.156502
+OERK,King Khaled International Airport,Riyadh,SA,24.957599639892578,46.69879913330078
+OMAA,Abu Dhabi International Airport,Abu Dhabi,AE,24.433000564575195,54.651100158691406
+OMDB,Dubai International Airport,Dubai,AE,25.2527999878,55.3643989563
+OOMS,Muscat International Airport,Muscat,OM,23.593299865722656,58.284400939941406
+OTHH,Hamad International Airport,Doha,QA,25.273056,51.608056
+RCTP,Taiwan Taoyuan International Airport,Taipei,TW,25.0777,121.233002
+RJAA,Narita International Airport,Tokyo / Narita,JP,35.764702,140.386002
+RJBB,Kansai International Airport,Izumisano,JP,34.427299,135.244003
+RJTT,Tokyo Haneda International Airport,"Ota, Tokyo",JP,35.552299,139.779999
+RKPK,Gimhae International Airport,Busan,KR,35.1795005798,128.93800354
+RKSI,Incheon International Airport,Seoul,KR,37.46910095214844,126.45099639892578
+RPLL,Ninoy Aquino International Airport,Manila,PH,14.5086,121.019997
+RPMD,Francisco Bangoy International Airport,Davao,PH,7.12552,125.646004
+SBGR,Guarulhos - Governador André Franco Montoro International Airport,São Paulo,BR,-23.435556411743164,-46.47305679321289
+SCEL,Comodoro Arturo Merino Benítez International Airport,Santiago,CL,-33.393001556396484,-70.78579711914062
+SEQM,Mariscal Sucre International Airport,Quito,EC,-0.129166666667,-78.3575
+SKBO,El Dorado International Airport,Bogota,CO,4.70159,-74.1469
+SUMU,Carrasco International /General C L Berisso Airport,Montevideo,UY,-34.838402,-56.0308
+VABB,Chhatrapati Shivaji International Airport,Mumbai,IN,19.0886993408,72.8678970337
+VECC,Netaji Subhash Chandra Bose International Airport,Kolkata,IN,22.654699325561523,88.44670104980469
+VHHH,Hong Kong International Airport,"Islands, New Territories",HK,22.308901,113.915001
+VIDP,Indira Gandhi International Airport,New Delhi,IN,28.5665,77.103104
+VMMC,Macau International Airport,Macau,MO,22.149599,113.592003
+VOBL,Kempegowda International Airport,Bangalore,IN,13.1979,77.706299
+VOCI,Cochin International Airport,Kochi,IN,10.152,76.401901
+VOHS,Rajiv Gandhi International Airport,Hyderabad,IN,17.231318,78.429855
+VOMM,Chennai International Airport,Chennai,IN,12.990005,80.169296
+VTBS,Suvarnabhumi Airport,Bangkok,TH,13.681099891662598,100.74700164794922
+VVNB,Noi Bai International Airport,"Soc Son, Hanoi",VN,21.221201,105.806999
+VVTS,Tan Son Nhat International Airport,Ho Chi Minh City,VN,10.8187999725,106.652000427
+WIII,Soekarno-Hatta International Airport,Jakarta,ID,-6.1255698204,106.65599823
+WMKK,Kuala Lumpur International Airport,Kuala Lumpur,MY,2.745579957962,101.70999908447
+WSSS,Singapore Changi Airport /  Changi Air Base (West),Singapore,SG,1.35019,103.994003
+YBBN,Brisbane International Airport,Brisbane,AU,-27.384199142456055,153.11700439453125
+YMML,Melbourne International Airport,Melbourne,AU,-37.673302,144.843002
+YPAD,Adelaide International Airport,Adelaide,AU,-34.945,138.531006
+YSSY,Sydney Kingsford Smith International Airport,Sydney,AU,-33.94609832763672,151.177001953125
+ZBAA,Beijing Capital International Airport,Beijing,CN,40.080101013183594,116.58499908447266
+ZGGG,Guangzhou Baiyun International Airport,"Huadu, Guangzhou",CN,23.392401,113.299004
+ZGSZ,Shenzhen Bao'an International Airport,"Bao'an, Shenzhen",CN,22.639299,113.810997
+ZPPP,Kunming Changshui International Airport,Kunming,CN,25.1019444,102.9291667
+ZSPD,Shanghai Pudong International Airport,Shanghai,CN,31.143400192260742,121.80500030517578
+ZSSS,Shanghai Hongqiao International Airport,Shanghai,CN,31.197900772094727,121.33599853515625
+ZUUU,Chengdu Shuangliu International Airport,Chengdu,CN,30.578500747680664,103.9469985961914
